@@ -1,0 +1,87 @@
+SITE DA BRUMDANCE STUDIO
+========================
+
+O QUE TEM NA PASTA
+  index.html      textos, idades, horários, depoimentos e perguntas
+  js/config.js    WhatsApp, endereço, CEP e horário de funcionamento
+  img/            fotos
+  css/estilo.css  cores e visual (só se quiser mudar o estilo)
+  js/site.js      funcionamento do site (não precisa mexer)
+  fonts/          letras usadas no site (não precisa mexer)
+
+Para ver o site no seu computador, dê dois cliques em index.html.
+Tudo que falta preencher aparece com fundo amarelo. O amarelo some
+sozinho quando você troca o texto.
+
+
+PARTE 1: TROCAR AS INFORMAÇÕES
+------------------------------
+Abra os arquivos com o Bloco de Notas (Windows) ou com o VS Code
+(gratuito, code.visualstudio.com). No Mac, prefira o VS Code.
+
+1. WhatsApp, endereço e horário de funcionamento
+   Abra js/config.js e troque o que está entre aspas. Não apague as aspas
+   nem as vírgulas. O WhatsApp é 55 + DDD + número, sem espaços.
+   Um arquivo só atualiza todos os botões, o mapa e o rodapé.
+
+2. Textos, idades, horários, depoimentos e perguntas
+   Abra index.html, aperte Ctrl+F e procure por  [EDITAR
+   Troque a marca inteira, com os colchetes, pelo texto certo.
+   Antes:   <td>[EDITAR: dias]</td>
+   Depois:  <td>Segunda e quarta</td>
+
+3. Mais turmas na tabela
+   Copie um bloco de <tr> até </tr> e cole logo abaixo.
+   Para tirar uma turma, apague o bloco inteiro.
+
+4. Fotos
+   Coloque sua foto na pasta img com o MESMO nome da que já está lá:
+     foto-principal.jpg          destaque do topo (deitada)
+     foto-ana.jpg                Ana Brum (em pé)
+     galeria-1.jpg, galeria-2.jpg, galeria-4.jpg   quadradas
+     galeria-3.jpg               em pé
+     galeria-5.jpg, galeria-6.jpg                  deitadas
+   Antes, diminua as fotos em squoosh.app: largura de até 1600 pixels,
+   formato MozJPEG (.jpg), de preferência com menos de 300 KB cada.
+   Depois, em index.html, descreva cada foto no trecho alt="...".
+   Peça autorização por escrito dos responsáveis antes de publicar
+   fotos de crianças e adolescentes.
+
+
+PARTE 2: PUBLICAR DE GRAÇA
+--------------------------
+OPÇÃO A: NETLIFY (mais simples)
+1. Crie uma conta gratuita em netlify.com.
+2. Abra app.netlify.com/drop
+3. Arraste a pasta brumdance-studio inteira para a página.
+4. O site entra no ar em um endereço terminado em .netlify.app.
+   Para escolher o nome, procure a opção de mudar o nome do site
+   nas configurações do projeto.
+5. Para atualizar, abra o projeto, entre em Deploys e arraste a pasta
+   de novo.
+
+OPÇÃO B: GITHUB PAGES (dá para editar pelo navegador)
+1. Crie uma conta gratuita em github.com.
+2. Clique em + e em New repository. Nome: brumdance-studio.
+   Marque Public e clique em Create repository.
+3. Clique em "uploading an existing file". Abra a pasta do site e arraste
+   TUDO que está dentro dela. O index.html precisa ficar na primeira tela
+   do repositório, fora de qualquer pasta. Clique em Commit changes.
+4. Vá em Settings, depois Pages. Em Branch, escolha main e / (root).
+   Clique em Save.
+5. Espere alguns minutos. O endereço aparece nessa mesma tela.
+6. Para editar, abra o arquivo, clique no lápis, mude e clique em
+   Commit changes.
+
+
+PARTE 3: DEPOIS DE PUBLICAR
+---------------------------
+1. Em index.html, troque [EDITAR: endereço do site] pelo endereço
+   publicado, sem barra no final, e publique de novo. Assim a imagem
+   aparece quando alguém compartilha o link.
+2. Abra o site no celular e toque em todos os botões de WhatsApp.
+3. Coloque o link na bio do Instagram.
+4. Cadastre a escola no Perfil da Empresa no Google (google.com/business)
+   com o mesmo endereço, telefone e site. É o que mais ajuda a aparecer
+   no mapa em buscas como "aula de ballet em Cambé".
+5. Cadastre o site em search.google.com/search-console.
