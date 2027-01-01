@@ -42,8 +42,9 @@
 
     /* ---------- Mapa e rota ---------- */
     if (!falta(dados.endereco)) {
+      // O número da sala fica fora da busca, para o mapa achar o prédio
       const destino = encodeURIComponent(
-        dados.endereco + ", Cambé - PR" + (falta(dados.cep) ? "" : ", " + dados.cep)
+        dados.endereco.replace(/,?\s*(sala|sl)\.?\s*\d+/i, "") + ", Cambé - PR" + (falta(dados.cep) ? "" : ", " + dados.cep)
       );
       const mapa = document.querySelector("[data-mapa]");
       mapa.src = "https://www.google.com/maps?q=" + destino + "&z=16&output=embed";
