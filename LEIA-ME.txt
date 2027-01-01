@@ -38,9 +38,9 @@ Abra os arquivos com o Bloco de Notas (Windows) ou com o VS Code
    Coloque sua foto na pasta img com o MESMO nome da que já está lá:
      foto-principal.jpg          destaque do topo (deitada)
      foto-ana.jpg                Ana Brum (em pé)
-     galeria-1.jpg, galeria-2.jpg, galeria-4.jpg   quadradas
-     galeria-3.jpg               em pé
-     galeria-5.jpg, galeria-6.jpg                  deitadas
+     galeria-1.jpg               grupo (deitada)
+     galeria-2.jpg               em pé
+     galeria-3.jpg, galeria-4.jpg                  quadradas
    Antes, diminua as fotos em squoosh.app: largura de até 1600 pixels,
    formato MozJPEG (.jpg), de preferência com menos de 300 KB cada.
    Depois, em index.html, descreva cada foto no trecho alt="...".
