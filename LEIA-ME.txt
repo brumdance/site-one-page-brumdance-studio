@@ -48,40 +48,35 @@ Abra os arquivos com o Bloco de Notas (Windows) ou com o VS Code
    fotos de crianças e adolescentes.
 
 
-PARTE 2: PUBLICAR DE GRAÇA
+PARTE 2: ATUALIZAR O SITE
+-------------------------
+Endereço do site: https://brumdance-studio.netlify.app
+
+O site está ligado ao GitHub: tudo que é salvo lá, na branch main,
+vai para o ar sozinho em pouco tempo.
+
+Para mudar um texto:
+1. Entre em github.com/brumdance/site-one-page-brumdance-studio
+2. Abra o arquivo (js/config.js ou index.html) e clique no lápis.
+3. Faça a mudança e clique em Commit changes.
+4. Espere um pouco e recarregue o site.
+
+Para trocar fotos:
+1. Abra a pasta img, clique em Add file e em Upload files.
+2. Envie a foto com o MESMO nome da antiga e clique em Commit changes.
+
+Se algo der errado: em app.netlify.com, abra o projeto brumdance-studio,
+entre em Deploys, escolha uma versão anterior e publique de novo.
+
+
+PARTE 3: ANTES DE DIVULGAR
 --------------------------
-OPÇÃO A: NETLIFY (mais simples)
-1. Crie uma conta gratuita em netlify.com.
-2. Abra app.netlify.com/drop
-3. Arraste a pasta brumdance-studio inteira para a página.
-4. O site entra no ar em um endereço terminado em .netlify.app.
-   Para escolher o nome, procure a opção de mudar o nome do site
-   nas configurações do projeto.
-5. Para atualizar, abra o projeto, entre em Deploys e arraste a pasta
-   de novo.
-
-OPÇÃO B: GITHUB PAGES (dá para editar pelo navegador)
-1. Crie uma conta gratuita em github.com.
-2. Clique em + e em New repository. Nome: brumdance-studio.
-   Marque Public e clique em Create repository.
-3. Clique em "uploading an existing file". Abra a pasta do site e arraste
-   TUDO que está dentro dela. O index.html precisa ficar na primeira tela
-   do repositório, fora de qualquer pasta. Clique em Commit changes.
-4. Vá em Settings, depois Pages. Em Branch, escolha main e / (root).
-   Clique em Save.
-5. Espere alguns minutos. O endereço aparece nessa mesma tela.
-6. Para editar, abra o arquivo, clique no lápis, mude e clique em
-   Commit changes.
-
-
-PARTE 3: DEPOIS DE PUBLICAR
----------------------------
-1. Em index.html, troque [EDITAR: endereço do site] pelo endereço
-   publicado, sem barra no final, e publique de novo. Assim a imagem
-   aparece quando alguém compartilha o link.
+1. Preencha tudo que aparece com fundo amarelo.
 2. Abra o site no celular e toque em todos os botões de WhatsApp.
 3. Coloque o link na bio do Instagram.
 4. Cadastre a escola no Perfil da Empresa no Google (google.com/business)
    com o mesmo endereço, telefone e site. É o que mais ajuda a aparecer
    no mapa em buscas como "aula de ballet em Cambé".
 5. Cadastre o site em search.google.com/search-console.
+6. Se o endereço do site mudar, troque também em index.html, na linha
+   que tem og:image.
